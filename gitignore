@@ -1,0 +1,21 @@
+# Dataset
+data/
+*.zip
+
+# Trained models
+*.keras
+*.h5
+
+# Project brief (marked confidential)
+*.docx
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+
+# Editor and macOS
+.vscode/
+.DS_Store
